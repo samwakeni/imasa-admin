@@ -1,0 +1,21 @@
+html,
+body {
+  height: 100%;
+}
+
+.form {
+  max-width: 300px;
+  padding: 0.5rem;
+}
+
+.form input[type="email"], input[id="new-pass"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form input[class="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
